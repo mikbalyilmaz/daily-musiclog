@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=SPBfx4_WT-w">
-  <img src="https://img.youtube.com/vi/SPBfx4_WT-w/hqdefault.jpg" width="320" alt="Pink Floyd - Julia Dream (1968)">
+<a href="https://www.youtube.com/watch?v=WF2JnOnJxwQ">
+  <img src="https://img.youtube.com/vi/WF2JnOnJxwQ/hqdefault.jpg" width="320" alt="Schubert - Symphony No.9 - IV. Allegro vivace">
 </a>
 
-**2026-11-24**: [Pink Floyd - Julia Dream (1968)](https://www.youtube.com/watch?v=SPBfx4_WT-w) · ThinkFloyd61
+**2026-12-01**: [Schubert - Symphony No.9 - IV. Allegro vivace](https://www.youtube.com/watch?v=WF2JnOnJxwQ) · panharmonicon
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-104 entries on 93 days between 2026-01-29 and 2026-11-24 (300 calendar days); 102 distinct videos.
+105 entries on 94 days between 2026-01-29 and 2026-12-01 (307 calendar days); 103 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
