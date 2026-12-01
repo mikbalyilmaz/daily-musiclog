@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=WF2JnOnJxwQ">
-  <img src="https://img.youtube.com/vi/WF2JnOnJxwQ/hqdefault.jpg" width="320" alt="Schubert - Symphony No.9 - IV. Allegro vivace">
+<a href="https://www.youtube.com/watch?v=zG6ncFFJaqw">
+  <img src="https://img.youtube.com/vi/zG6ncFFJaqw/hqdefault.jpg" width="320" alt="Thurisaz - Years of silence">
 </a>
 
-**2026-12-01**: [Schubert - Symphony No.9 - IV. Allegro vivace](https://www.youtube.com/watch?v=WF2JnOnJxwQ) · panharmonicon
+**2026-12-02**: [Thurisaz - Years of silence](https://www.youtube.com/watch?v=zG6ncFFJaqw) · nMAsee
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-105 entries on 94 days between 2026-01-29 and 2026-12-01 (307 calendar days); 103 distinct videos.
+106 entries on 95 days between 2026-01-29 and 2026-12-02 (308 calendar days); 104 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
