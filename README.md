@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=zG6ncFFJaqw">
-  <img src="https://img.youtube.com/vi/zG6ncFFJaqw/hqdefault.jpg" width="320" alt="Thurisaz - Years of silence">
+<a href="https://www.youtube.com/watch?v=diHFEapOr_E">
+  <img src="https://img.youtube.com/vi/diHFEapOr_E/hqdefault.jpg" width="320" alt="Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959">
 </a>
 
-**2026-12-02**: [Thurisaz - Years of silence](https://www.youtube.com/watch?v=zG6ncFFJaqw) · nMAsee
+**2026-12-03**: [Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959](https://www.youtube.com/watch?v=diHFEapOr_E) · 999dsfa
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-106 entries on 95 days between 2026-01-29 and 2026-12-02 (308 calendar days); 104 distinct videos.
+107 entries on 96 days between 2026-01-29 and 2026-12-03 (309 calendar days); 105 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
