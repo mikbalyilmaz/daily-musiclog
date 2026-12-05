@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=diHFEapOr_E">
-  <img src="https://img.youtube.com/vi/diHFEapOr_E/hqdefault.jpg" width="320" alt="Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959">
+<a href="https://www.youtube.com/watch?v=O8873jk33D4">
+  <img src="https://img.youtube.com/vi/O8873jk33D4/hqdefault.jpg" width="320" alt="Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963">
 </a>
 
-**2026-12-03**: [Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959](https://www.youtube.com/watch?v=diHFEapOr_E) · 999dsfa
+**2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-107 entries on 96 days between 2026-01-29 and 2026-12-03 (309 calendar days); 105 distinct videos.
+108 entries on 97 days between 2026-01-29 and 2026-12-05 (311 calendar days); 106 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)

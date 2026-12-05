@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
 - **2026-12-03**: [Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959](https://www.youtube.com/watch?v=diHFEapOr_E) · 999dsfa
 - **2026-12-02**: [Thurisaz - Years of silence](https://www.youtube.com/watch?v=zG6ncFFJaqw) · nMAsee
 - **2026-12-01**: [Schubert - Symphony No.9 - IV. Allegro vivace](https://www.youtube.com/watch?v=WF2JnOnJxwQ) · panharmonicon
