@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=UlKrH07au6E">
-  <img src="https://img.youtube.com/vi/UlKrH07au6E/hqdefault.jpg" width="320" alt="King Crimson - I Talk To The Wind">
+<a href="https://www.youtube.com/watch?v=rIB5_g4WPio">
+  <img src="https://img.youtube.com/vi/rIB5_g4WPio/hqdefault.jpg" width="320" alt="Dondante">
 </a>
 
-**2026-12-06**: [King Crimson - I Talk To The Wind](https://www.youtube.com/watch?v=UlKrH07au6E) · King Crimson
+**2026-12-07**: [Dondante](https://www.youtube.com/watch?v=rIB5_g4WPio) · My Morning Jacket - Topic
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-109 entries on 98 days between 2026-01-29 and 2026-12-06 (312 calendar days); 107 distinct videos.
+110 entries on 99 days between 2026-01-29 and 2026-12-07 (313 calendar days); 108 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
