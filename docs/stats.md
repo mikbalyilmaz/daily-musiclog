@@ -2,9 +2,9 @@
 
 Generated from `data/daily_tracks.csv`.
 
-108 entries on 97 days between 2026-01-29 and 2026-12-05 (311 calendar days); 106 distinct videos.
+109 entries on 98 days between 2026-01-29 and 2026-12-06 (312 calendar days); 107 distinct videos.
 
-- Days without an entry: 214 of 311.
+- Days without an entry: 214 of 312.
 - Longest run of consecutive days with an entry: 13 (2026-10-30 to 2026-11-11).
 - Days with more than one entry: 8.
 
@@ -22,11 +22,11 @@ Generated from `data/daily_tracks.csv`.
 | 2026-09 | 3 | 1 |
 | 2026-10 | 22 | 19 |
 | 2026-11 | 24 | 22 |
-| 2026-12 | 4 | 4 |
+| 2026-12 | 5 | 5 |
 
 ## Artists with two or more entries
 
-The artist is the name given in the title of the video or by its channel (composer or performer); 9 of 108 entries name none. 77 different names.
+The artist is the name given in the title of the video or by its channel (composer or performer); 9 of 109 entries name none. 77 different names.
 
 | Artist | Entries |
 |---|---:|
@@ -40,6 +40,7 @@ The artist is the name given in the title of the video or by its channel (compos
 | Erik Satie | 2 |
 | Frank Sinatra | 2 |
 | Jeff Buckley | 2 |
+| King Crimson | 2 |
 | Ludovico Einaudi | 2 |
 | Niyazi Sayın & Necdet Yaşar | 2 |
 | Otis Redding | 2 |
@@ -58,6 +59,7 @@ The artist is the name given in the title of the video or by its channel (compos
 | Del Vivaldi | 2 |
 | DW Classical Music | 2 |
 | jeffbuckleyVEVO | 2 |
+| King Crimson | 2 |
 | mavi07gece | 2 |
 | RHINO | 2 |
 | SNOT | 2 |

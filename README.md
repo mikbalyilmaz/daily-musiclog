@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=O8873jk33D4">
-  <img src="https://img.youtube.com/vi/O8873jk33D4/hqdefault.jpg" width="320" alt="Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963">
+<a href="https://www.youtube.com/watch?v=UlKrH07au6E">
+  <img src="https://img.youtube.com/vi/UlKrH07au6E/hqdefault.jpg" width="320" alt="King Crimson - I Talk To The Wind">
 </a>
 
-**2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
+**2026-12-06**: [King Crimson - I Talk To The Wind](https://www.youtube.com/watch?v=UlKrH07au6E) · King Crimson
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-108 entries on 97 days between 2026-01-29 and 2026-12-05 (311 calendar days); 106 distinct videos.
+109 entries on 98 days between 2026-01-29 and 2026-12-06 (312 calendar days); 107 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)

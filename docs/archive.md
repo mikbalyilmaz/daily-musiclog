@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-06**: [King Crimson - I Talk To The Wind](https://www.youtube.com/watch?v=UlKrH07au6E) · King Crimson
 - **2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
 - **2026-12-03**: [Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959](https://www.youtube.com/watch?v=diHFEapOr_E) · 999dsfa
 - **2026-12-02**: [Thurisaz - Years of silence](https://www.youtube.com/watch?v=zG6ncFFJaqw) · nMAsee
