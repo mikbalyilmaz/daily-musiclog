@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-08**: [My Favorite Things](https://www.youtube.com/watch?v=rqpriUFsMQQ) · John Coltrane - Topic
 - **2026-12-07**: [Dondante](https://www.youtube.com/watch?v=rIB5_g4WPio) · My Morning Jacket - Topic
 - **2026-12-06**: [King Crimson - I Talk To The Wind](https://www.youtube.com/watch?v=UlKrH07au6E) · King Crimson
 - **2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
