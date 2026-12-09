@@ -2,9 +2,9 @@
 
 Generated from `data/daily_tracks.csv`.
 
-111 entries on 100 days between 2026-01-29 and 2026-12-08 (314 calendar days); 109 distinct videos.
+112 entries on 101 days between 2026-01-29 and 2026-12-09 (315 calendar days); 110 distinct videos.
 
-- Days without an entry: 214 of 314.
+- Days without an entry: 214 of 315.
 - Longest run of consecutive days with an entry: 13 (2026-10-30 to 2026-11-11).
 - Days with more than one entry: 8.
 
@@ -22,11 +22,11 @@ Generated from `data/daily_tracks.csv`.
 | 2026-09 | 3 | 1 |
 | 2026-10 | 22 | 19 |
 | 2026-11 | 24 | 22 |
-| 2026-12 | 7 | 7 |
+| 2026-12 | 8 | 8 |
 
 ## Artists with two or more entries
 
-The artist is the name given in the title of the video or by its channel (composer or performer); 9 of 111 entries name none. 79 different names.
+The artist is the name given in the title of the video or by its channel (composer or performer); 9 of 112 entries name none. 79 different names.
 
 | Artist | Entries |
 |---|---:|
@@ -36,6 +36,7 @@ The artist is the name given in the title of the video or by its channel (compos
 | The Jubalaires | 3 |
 | Vivaldi | 3 |
 | B.B. King | 2 |
+| Chet Baker | 2 |
 | Dede Efendi | 2 |
 | Erik Satie | 2 |
 | Frank Sinatra | 2 |

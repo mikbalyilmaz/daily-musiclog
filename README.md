@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=rqpriUFsMQQ">
-  <img src="https://img.youtube.com/vi/rqpriUFsMQQ/hqdefault.jpg" width="320" alt="My Favorite Things">
+<a href="https://www.youtube.com/watch?v=3y11EHQAGhU">
+  <img src="https://img.youtube.com/vi/3y11EHQAGhU/hqdefault.jpg" width="320" alt="Chet Baker - Born to Be Blue">
 </a>
 
-**2026-12-08**: [My Favorite Things](https://www.youtube.com/watch?v=rqpriUFsMQQ) · John Coltrane - Topic
+**2026-12-09**: [Chet Baker - Born to Be Blue](https://www.youtube.com/watch?v=3y11EHQAGhU) · pelodelperro
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-111 entries on 100 days between 2026-01-29 and 2026-12-08 (314 calendar days); 109 distinct videos.
+112 entries on 101 days between 2026-01-29 and 2026-12-09 (315 calendar days); 110 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
