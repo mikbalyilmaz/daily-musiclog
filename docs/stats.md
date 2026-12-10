@@ -2,9 +2,9 @@
 
 Generated from `data/daily_tracks.csv`.
 
-112 entries on 101 days between 2026-01-29 and 2026-12-09 (315 calendar days); 110 distinct videos.
+113 entries on 102 days between 2026-01-29 and 2026-12-10 (316 calendar days); 111 distinct videos.
 
-- Days without an entry: 214 of 315.
+- Days without an entry: 214 of 316.
 - Longest run of consecutive days with an entry: 13 (2026-10-30 to 2026-11-11).
 - Days with more than one entry: 8.
 
@@ -22,11 +22,11 @@ Generated from `data/daily_tracks.csv`.
 | 2026-09 | 3 | 1 |
 | 2026-10 | 22 | 19 |
 | 2026-11 | 24 | 22 |
-| 2026-12 | 8 | 8 |
+| 2026-12 | 9 | 9 |
 
 ## Artists with two or more entries
 
-The artist is the name given in the title of the video or by its channel (composer or performer); 9 of 112 entries name none. 79 different names.
+The artist is the name given in the title of the video or by its channel (composer or performer); 10 of 113 entries name none. 79 different names.
 
 | Artist | Entries |
 |---|---:|
@@ -64,6 +64,7 @@ The artist is the name given in the title of the video or by its channel (compos
 | mavi07gece | 2 |
 | RHINO | 2 |
 | SNOT | 2 |
+| The Ed Sullivan Show | 2 |
 
 ## Videos entered more than once
 

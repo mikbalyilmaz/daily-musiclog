@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=3y11EHQAGhU">
-  <img src="https://img.youtube.com/vi/3y11EHQAGhU/hqdefault.jpg" width="320" alt="Chet Baker - Born to Be Blue">
+<a href="https://www.youtube.com/watch?v=myRc-3oF1d0">
+  <img src="https://img.youtube.com/vi/myRc-3oF1d0/hqdefault.jpg" width="320" alt="Ella Fitzgerald and Duke Ellington &quot;It Don't Mean A Thing (If It Ain't Got That Swing)&quot;">
 </a>
 
-**2026-12-09**: [Chet Baker - Born to Be Blue](https://www.youtube.com/watch?v=3y11EHQAGhU) · pelodelperro
+**2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-112 entries on 101 days between 2026-01-29 and 2026-12-09 (315 calendar days); 110 distinct videos.
+113 entries on 102 days between 2026-01-29 and 2026-12-10 (316 calendar days); 111 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
