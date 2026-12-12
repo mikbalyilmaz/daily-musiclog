@@ -2,9 +2,9 @@
 
 Generated from `data/daily_tracks.csv`.
 
-113 entries on 102 days between 2026-01-29 and 2026-12-10 (316 calendar days); 111 distinct videos.
+114 entries on 103 days between 2026-01-29 and 2026-12-12 (318 calendar days); 112 distinct videos.
 
-- Days without an entry: 214 of 316.
+- Days without an entry: 215 of 318.
 - Longest run of consecutive days with an entry: 13 (2026-10-30 to 2026-11-11).
 - Days with more than one entry: 8.
 
@@ -22,11 +22,11 @@ Generated from `data/daily_tracks.csv`.
 | 2026-09 | 3 | 1 |
 | 2026-10 | 22 | 19 |
 | 2026-11 | 24 | 22 |
-| 2026-12 | 9 | 9 |
+| 2026-12 | 10 | 10 |
 
 ## Artists with two or more entries
 
-The artist is the name given in the title of the video or by its channel (composer or performer); 10 of 113 entries name none. 79 different names.
+The artist is the name given in the title of the video or by its channel (composer or performer); 10 of 114 entries name none. 80 different names.
 
 | Artist | Entries |
 |---|---:|

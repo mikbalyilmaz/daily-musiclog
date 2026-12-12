@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=myRc-3oF1d0">
-  <img src="https://img.youtube.com/vi/myRc-3oF1d0/hqdefault.jpg" width="320" alt="Ella Fitzgerald and Duke Ellington &quot;It Don't Mean A Thing (If It Ain't Got That Swing)&quot;">
+<a href="https://www.youtube.com/watch?v=p3NZn0mA_XI">
+  <img src="https://img.youtube.com/vi/p3NZn0mA_XI/hqdefault.jpg" width="320" alt="Look On Down From The Bridge">
 </a>
 
-**2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show
+**2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-113 entries on 102 days between 2026-01-29 and 2026-12-10 (316 calendar days); 111 distinct videos.
+114 entries on 103 days between 2026-01-29 and 2026-12-12 (318 calendar days); 112 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)

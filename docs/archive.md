@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
 - **2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show
 - **2026-12-09**: [Chet Baker - Born to Be Blue](https://www.youtube.com/watch?v=3y11EHQAGhU) · pelodelperro
 - **2026-12-08**: [My Favorite Things](https://www.youtube.com/watch?v=rqpriUFsMQQ) · John Coltrane - Topic
