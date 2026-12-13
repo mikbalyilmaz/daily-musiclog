@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=p3NZn0mA_XI">
-  <img src="https://img.youtube.com/vi/p3NZn0mA_XI/hqdefault.jpg" width="320" alt="Look On Down From The Bridge">
+<a href="https://www.youtube.com/watch?v=qziKtfY6L6k">
+  <img src="https://img.youtube.com/vi/qziKtfY6L6k/hqdefault.jpg" width="320" alt="Barış Manço : Kol Düğmeleri HD Klip">
 </a>
 
-**2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
+**2026-12-14**: [Barış Manço : Kol Düğmeleri HD Klip](https://www.youtube.com/watch?v=qziKtfY6L6k) · MancoTv
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-114 entries on 103 days between 2026-01-29 and 2026-12-12 (318 calendar days); 112 distinct videos.
+115 entries on 104 days between 2026-01-29 and 2026-12-14 (320 calendar days); 113 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
