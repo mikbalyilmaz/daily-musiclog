@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
 - **2026-12-14**: [Barış Manço : Kol Düğmeleri HD Klip](https://www.youtube.com/watch?v=qziKtfY6L6k) · MancoTv
 - **2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
 - **2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show

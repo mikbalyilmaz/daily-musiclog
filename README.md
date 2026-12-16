@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=qziKtfY6L6k">
-  <img src="https://img.youtube.com/vi/qziKtfY6L6k/hqdefault.jpg" width="320" alt="Barış Manço : Kol Düğmeleri HD Klip">
+<a href="https://www.youtube.com/watch?v=YH3o6GxlzMw">
+  <img src="https://img.youtube.com/vi/YH3o6GxlzMw/hqdefault.jpg" width="320" alt="Zülfü Livaneli - Kan Çiçekleri">
 </a>
 
-**2026-12-14**: [Barış Manço : Kol Düğmeleri HD Klip](https://www.youtube.com/watch?v=qziKtfY6L6k) · MancoTv
+**2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-115 entries on 104 days between 2026-01-29 and 2026-12-14 (320 calendar days); 113 distinct videos.
+116 entries on 105 days between 2026-01-29 and 2026-12-16 (322 calendar days); 114 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
