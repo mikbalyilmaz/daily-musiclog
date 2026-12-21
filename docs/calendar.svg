@@ -340,7 +340,7 @@
 <rect x="624" y="68" width="11" height="11" rx="2" fill="#ebedf0"/>
 <rect x="624" y="81" width="11" height="11" rx="2" fill="#ebedf0"/>
 <rect x="624" y="94" width="11" height="11" rx="2" fill="#ebedf0"/>
-<rect x="637" y="16" width="11" height="11" rx="2" fill="#9bb3e0"/>
+<rect x="637" y="16" width="11" height="11" rx="2" fill="#4d73c4"/>
 <text x="26" y="122">Entries per day:</text>
 <rect x="104" y="113" width="11" height="11" rx="2" fill="#ebedf0"/><text x="118" y="122">0</text>
 <rect x="138" y="113" width="11" height="11" rx="2" fill="#9bb3e0"/><text x="152" y="122">1</text>

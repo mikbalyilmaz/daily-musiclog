@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=rrVDATvUitA">
-  <img src="https://img.youtube.com/vi/rrVDATvUitA/hqdefault.jpg" width="320" alt="Air - Johann Sebastian Bach">
+<a href="https://www.youtube.com/watch?v=MtHwRcn8J2c">
+  <img src="https://img.youtube.com/vi/MtHwRcn8J2c/hqdefault.jpg" width="320" alt="Bob Dylan - Like a Rolling Stone (Live at the Newport Folk Festival, 1965)">
 </a>
 
-**2026-12-21**: [Air - Johann Sebastian Bach](https://www.youtube.com/watch?v=rrVDATvUitA) · NEBELWARNER
+**2026-12-21**: [Bob Dylan - Like a Rolling Stone (Live at the Newport Folk Festival, 1965)](https://www.youtube.com/watch?v=MtHwRcn8J2c) · BobDylanVEVO
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-117 entries on 106 days between 2026-01-29 and 2026-12-21 (327 calendar days); 115 distinct videos.
+118 entries on 106 days between 2026-01-29 and 2026-12-21 (327 calendar days); 116 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
