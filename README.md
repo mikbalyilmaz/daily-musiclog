@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=YH3o6GxlzMw">
-  <img src="https://img.youtube.com/vi/YH3o6GxlzMw/hqdefault.jpg" width="320" alt="Zülfü Livaneli - Kan Çiçekleri">
+<a href="https://www.youtube.com/watch?v=rrVDATvUitA">
+  <img src="https://img.youtube.com/vi/rrVDATvUitA/hqdefault.jpg" width="320" alt="Air - Johann Sebastian Bach">
 </a>
 
-**2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
+**2026-12-21**: [Air - Johann Sebastian Bach](https://www.youtube.com/watch?v=rrVDATvUitA) · NEBELWARNER
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-116 entries on 105 days between 2026-01-29 and 2026-12-16 (322 calendar days); 114 distinct videos.
+117 entries on 106 days between 2026-01-29 and 2026-12-21 (327 calendar days); 115 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
