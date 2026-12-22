@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-22**: [Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)](https://www.youtube.com/watch?v=qWfaSle5sIs) · BobDylanVEVO
 - **2026-12-21**: [Bob Dylan - Like a Rolling Stone (Live at the Newport Folk Festival, 1965)](https://www.youtube.com/watch?v=MtHwRcn8J2c) · BobDylanVEVO
 - **2026-12-21**: [Air - Johann Sebastian Bach](https://www.youtube.com/watch?v=rrVDATvUitA) · NEBELWARNER
 - **2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
