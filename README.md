@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=1VaWzL11hG0">
-  <img src="https://img.youtube.com/vi/1VaWzL11hG0/hqdefault.jpg" width="320" alt="Bob Dylan - North Country Blues (Live at the Newport Folk Festival, 1963)">
+<a href="https://www.youtube.com/watch?v=U3HXJqFDLjY">
+  <img src="https://img.youtube.com/vi/U3HXJqFDLjY/hqdefault.jpg" width="320" alt="Küsüb getdi">
 </a>
 
-**2026-12-23**: [Bob Dylan - North Country Blues (Live at the Newport Folk Festival, 1963)](https://www.youtube.com/watch?v=1VaWzL11hG0) · BobDylanVEVO
+**2026-12-23**: [Küsüb getdi](https://www.youtube.com/watch?v=U3HXJqFDLjY) · Gülağa Məmmədov - Topic
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-120 entries on 108 days between 2026-01-29 and 2026-12-23 (329 calendar days); 118 distinct videos.
+121 entries on 108 days between 2026-01-29 and 2026-12-23 (329 calendar days); 119 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
