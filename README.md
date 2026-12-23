@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=qWfaSle5sIs">
-  <img src="https://img.youtube.com/vi/qWfaSle5sIs/hqdefault.jpg" width="320" alt="Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)">
+<a href="https://www.youtube.com/watch?v=1VaWzL11hG0">
+  <img src="https://img.youtube.com/vi/1VaWzL11hG0/hqdefault.jpg" width="320" alt="Bob Dylan - North Country Blues (Live at the Newport Folk Festival, 1963)">
 </a>
 
-**2026-12-22**: [Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)](https://www.youtube.com/watch?v=qWfaSle5sIs) · BobDylanVEVO
+**2026-12-23**: [Bob Dylan - North Country Blues (Live at the Newport Folk Festival, 1963)](https://www.youtube.com/watch?v=1VaWzL11hG0) · BobDylanVEVO
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-119 entries on 107 days between 2026-01-29 and 2026-12-22 (328 calendar days); 117 distinct videos.
+120 entries on 108 days between 2026-01-29 and 2026-12-23 (329 calendar days); 118 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)

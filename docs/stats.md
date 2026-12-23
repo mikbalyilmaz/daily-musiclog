@@ -2,9 +2,9 @@
 
 Generated from `data/daily_tracks.csv`.
 
-119 entries on 107 days between 2026-01-29 and 2026-12-22 (328 calendar days); 117 distinct videos.
+120 entries on 108 days between 2026-01-29 and 2026-12-23 (329 calendar days); 118 distinct videos.
 
-- Days without an entry: 221 of 328.
+- Days without an entry: 221 of 329.
 - Longest run of consecutive days with an entry: 13 (2026-10-30 to 2026-11-11).
 - Days with more than one entry: 9.
 
@@ -22,21 +22,21 @@ Generated from `data/daily_tracks.csv`.
 | 2026-09 | 3 | 1 |
 | 2026-10 | 22 | 19 |
 | 2026-11 | 24 | 22 |
-| 2026-12 | 15 | 14 |
+| 2026-12 | 16 | 15 |
 
 ## Artists with two or more entries
 
-The artist is the name given in the title of the video or by its channel (composer or performer); 10 of 119 entries name none. 84 different names.
+The artist is the name given in the title of the video or by its channel (composer or performer); 10 of 120 entries name none. 84 different names.
 
 | Artist | Entries |
 |---|---:|
 | Anouar Brahem | 4 |
 | MFÖ | 4 |
+| Bob Dylan | 3 |
 | Fikret Kızılok | 3 |
 | The Jubalaires | 3 |
 | Vivaldi | 3 |
 | B.B. King | 2 |
-| Bob Dylan | 2 |
 | Chet Baker | 2 |
 | Dede Efendi | 2 |
 | Erik Satie | 2 |
@@ -53,12 +53,12 @@ The artist is the name given in the title of the video or by its channel (compos
 
 | Channel | Entries |
 |---|---:|
+| BobDylanVEVO | 3 |
 | Kalan Müzik | 3 |
 | OSSİ MÜZİK | 3 |
 | SbrPL | 3 |
 | Anouar Brahem | 2 |
 | Anouar Brahem - Topic | 2 |
-| BobDylanVEVO | 2 |
 | Del Vivaldi | 2 |
 | DW Classical Music | 2 |
 | jeffbuckleyVEVO | 2 |
