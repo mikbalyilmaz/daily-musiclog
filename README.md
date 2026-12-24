@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=U3HXJqFDLjY">
-  <img src="https://img.youtube.com/vi/U3HXJqFDLjY/hqdefault.jpg" width="320" alt="Küsüb getdi">
+<a href="https://www.youtube.com/watch?v=ITYVXUvMtHI">
+  <img src="https://img.youtube.com/vi/ITYVXUvMtHI/hqdefault.jpg" width="320" alt="Françoise Hardy - Le Temps de l'Amour">
 </a>
 
-**2026-12-23**: [Küsüb getdi](https://www.youtube.com/watch?v=U3HXJqFDLjY) · Gülağa Məmmədov - Topic
+**2026-12-24**: [Françoise Hardy - Le Temps de l'Amour](https://www.youtube.com/watch?v=ITYVXUvMtHI) · MsTifultova
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-121 entries on 108 days between 2026-01-29 and 2026-12-23 (329 calendar days); 119 distinct videos.
+122 entries on 109 days between 2026-01-29 and 2026-12-24 (330 calendar days); 120 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)

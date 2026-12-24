@@ -2,6 +2,7 @@
 
 Generated from `data/daily_tracks.csv`; newest first.
 
+- **2026-12-24**: [Françoise Hardy - Le Temps de l'Amour](https://www.youtube.com/watch?v=ITYVXUvMtHI) · MsTifultova
 - **2026-12-23**: [Küsüb getdi](https://www.youtube.com/watch?v=U3HXJqFDLjY) · Gülağa Məmmədov - Topic
 - **2026-12-23**: [Bob Dylan - North Country Blues (Live at the Newport Folk Festival, 1963)](https://www.youtube.com/watch?v=1VaWzL11hG0) · BobDylanVEVO
 - **2026-12-22**: [Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)](https://www.youtube.com/watch?v=qWfaSle5sIs) · BobDylanVEVO
