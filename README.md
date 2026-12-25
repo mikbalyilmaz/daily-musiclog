@@ -6,15 +6,15 @@ the newest entry is shown below and on my [GitHub profile](https://github.com/mi
 ## Latest entry
 
 <!-- CHOSEN_TODAY:START -->
-<a href="https://www.youtube.com/watch?v=ITYVXUvMtHI">
-  <img src="https://img.youtube.com/vi/ITYVXUvMtHI/hqdefault.jpg" width="320" alt="Françoise Hardy - Le Temps de l'Amour">
+<a href="https://www.youtube.com/watch?v=lTzxqfTOStw">
+  <img src="https://img.youtube.com/vi/lTzxqfTOStw/hqdefault.jpg" width="320" alt="Nobahari">
 </a>
 
-**2026-12-24**: [Françoise Hardy - Le Temps de l'Amour](https://www.youtube.com/watch?v=ITYVXUvMtHI) · MsTifultova
+**2026-12-25**: [Nobahari](https://www.youtube.com/watch?v=lTzxqfTOStw) · Mohsen Namjoo - Topic
 <!-- CHOSEN_TODAY:END -->
 
 <!-- STATS:START -->
-122 entries on 109 days between 2026-01-29 and 2026-12-24 (330 calendar days); 120 distinct videos.
+123 entries on 110 days between 2026-01-29 and 2026-12-25 (331 calendar days); 121 distinct videos.
 <!-- STATS:END -->
 
 ![Entries per day](docs/calendar.svg)
